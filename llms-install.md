@@ -25,3 +25,7 @@ cline mcp install --yes --json agentnet -- py -3.12 -B -X utf8 "$ScriptPath"
 Expect installed status with stdio transport. For the Cline extension or Cursor, merge the README configuration into the client's MCP settings with absolute paths. Preserve existing entries. Cursor Agent CLI users can verify with `agent mcp list` and `agent mcp list-tools agentnet`.
 
 Check for eight tools. Search for invoice with agentnet.discover and review document_extract with agentnet.checkout. Expect a planned 0.01 USDC, zero due and checkout disabled. Stop if those terms differ. Use synthetic inputs only. No paid execution or document upload is supported.
+
+## Directory installs using mcp.json
+
+The manifest expects `valorem-agentnet-mcp` on the client PATH. From the cloned repository root run `python3 -m pip install .` in a clean virtual environment. Start the client from that environment or replace the command in your local configuration with the absolute path to the installed executable. Do not install a similarly named package by searching a package index. Use only one configuration for AgentNet.
