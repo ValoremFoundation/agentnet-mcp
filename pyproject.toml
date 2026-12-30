@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valorem-agentnet-mcp"
+version = "1.0.0"
+description = "AgentNet local MCP server for service discovery, request drafts and invoice terms review"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+valorem-agentnet-mcp = "agentnet_mcp.pilots.server:main"
+
+[project.urls]
+Repository = "https://github.com/ValoremFoundation/agentnet-mcp"
+
+[tool.setuptools]
+packages = ["agentnet_mcp", "agentnet_mcp.pilots", "agentnet_mcp.sdk"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+agentnet_mcp = ["catalog/operations.json", "catalog/document-review.json", "pilots/offers.json", "sdk/*.mjs"]

@@ -1,0 +1,16 @@
+{
+  "operation": "document_extract",
+  "preview": "browser_local_field_check",
+  "preview_charge": 0,
+  "planned_price": {
+    "asset": "USDC",
+    "amount_atomic": "10000",
+    "decimals": 6,
+    "basis": "per_document"
+  },
+  "checkout_enabled": false,
+  "formats": ["plain_text"],
+  "max_utf8_bytes": 32768,
+  "fields": ["reference", "date", "issuer", "total", "currency"],
+  "aliases": ["document", "invoice", "purchase order", "rfq", "quote", "factura", "fatura", "facture", "rechnung", "发票"]
+}

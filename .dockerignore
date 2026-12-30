@@ -1,0 +1,6 @@
+**
+!agentnet_mcp/
+!agentnet_mcp/**
+!LICENSE
+**/__pycache__
+**/*.pyc

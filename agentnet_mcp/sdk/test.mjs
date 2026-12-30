@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {search,describe,documentReview} from './client.mjs';
+import {execFileSync} from 'node:child_process';
+const python=process.platform==='win32'?'py':'python3';
+const run=(cmd,args)=>JSON.parse(execFileSync(cmd,args,{encoding:'utf8',timeout:30000}));
+const py=run(python,[...(python==='py'?['-3']:[]),'-m','agentnet_mcp.sdk.example']);
+assert.deepEqual(run(process.execPath,['agentnet_mcp/sdk/example.mjs']),py);
+assert(py.matches.items.some(item=>item.id==='document_extract'));
+assert.equal(py.terms.paid,false);
+assert.equal((await describe('rfq-brief')).proposed_usd_cents,900);
+await assert.rejects(describe('missing'));
+await assert.rejects(search('*',{limit:21}));
+const ids=new Set();
+let offset=0;
+do {
+  const page=await search('*',{offset,limit:20});
+  for(const row of page.items)ids.add(row.id);
+  assert(page.next_offset===null||page.next_offset>offset);
+  offset=page.next_offset;
+} while(offset!==null);
+assert.equal(ids.size,298);
+console.log('SDK parity passed, 298 IDs and review only');

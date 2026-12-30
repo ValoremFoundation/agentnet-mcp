@@ -1,0 +1,2688 @@
+{
+  "version": "8.6",
+  "purpose": "Product roadmap only. Never use this file to initiate a payment.",
+  "operations": [
+    {
+      "id": "json_validate",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "json_repair",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "json_schema_generate",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "csv_to_json",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "json_to_csv",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "xml_to_json",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "html_to_markdown",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "markdown_to_html",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "text_clean",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "record_deduplicate",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "data_normalize",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "datetime_convert",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "unit_convert",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "address_normalize",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "phone_normalize",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "url_normalize",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_syntax_validate",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "file_convert",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "field_extract",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "text_diff",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "pdf_text_extract",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "table_normalize",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "document_redact",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "content_deduplicate",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "data_quality_score",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "table_extract",
+      "tier": 1,
+      "family": "Data conversion",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "summarize",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sentiment_detect",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "intent_classify",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "entity_extract",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "language_detect",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "translate",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "document_classify",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "structured_generate",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "content_classify",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "text_classify",
+      "tier": 1,
+      "family": "Language and AI",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "company_lookup",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "website_extract",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "business_verify",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "document_extract",
+      "tier": 1,
+      "family": "Information",
+      "status": "Local tests",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "supplier_search",
+      "tier": 1,
+      "family": "Information",
+      "status": "Local tests",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "rfq_search",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "price_lookup",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "opportunity_match_preview",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "supplier_verify",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "procurement_monitor",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "web_search",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "web_contents",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "geocode_address",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "entity_lookup",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "fact_check",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "source_compare",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_verify",
+      "tier": 1,
+      "family": "Information",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "discover",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "catalog_read",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_read",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "search_by_location",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "search_by_capability",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "price_preview",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "eligibility_check",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sample_preview",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "schema_read",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_profile_read",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "service_area_read",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "availability_read",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "rights_summary",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "tool_discover",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "quote_status",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "delivery_status",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "receipt_verify",
+      "tier": 1,
+      "family": "Discovery",
+      "status": "Planned",
+      "role": "Scoped read",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "new_requirement",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "opportunity_match",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "supplier_territory_match",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "supplier_availability",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "price_history",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "buyer_supplier_fit",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "distressed_inventory",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "procurement_requirements",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "commercial_report",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "company_enrich",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "company_search",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "competitor_scan",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "lead_brief",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "prospect_list",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "research_brief",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "company_brief",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "product_compare",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "decision_support",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "demand_verify",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "capacity_confirm",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "dispatch_confirm",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "inventory_verify",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "freight_estimate",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "supplier_rank",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "price_compare",
+      "tier": 2,
+      "family": "Commercial intelligence",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_signup",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "business_claim",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "representative_verify",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "domain_verify",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_identity_verify",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_invite",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_invite_accept",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_profile_edit",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_team_add",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_role_assign",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_role_revoke",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_verify",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_suspend",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_reactivate",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_offboard",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "payout_setup",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_earnings_read",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_history_read",
+      "tier": 2,
+      "family": "Provider onboarding",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_create",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_claim_slug",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_brand",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_contact_configure",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_service_add",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_service_area",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_quote_form",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_booking_link",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_preview",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_publish",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Permission required",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_update",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_domain_bind",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_tls_verify",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_catalog",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_mcp_profile",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_schema_markup",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_sitemap",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_search_visibility",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_lead_capture",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_analytics",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_unpublish",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subsite_restore",
+      "tier": 2,
+      "family": "Provider subsites",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_offer",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_draft",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_price_set",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_territory_set",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_terms_set",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_availability_set",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_sample_attach",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_review",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_publish",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_pause",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_revoke",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "manual_fulfillment_setup",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "api_connect",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mcp_connect",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "connector_test",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "connector_revoke",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "inventory_import",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "inventory_refresh",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "inventory_expire",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "vault_create",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "vault_upload",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "vault_grant",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "vault_revoke",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "data_license_set",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "data_license_check",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "data_delivery_audit",
+      "tier": 2,
+      "family": "Provider offers and data",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_draft",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_send",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Permission required",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_reply",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_receive",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_thread_read",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_attachment_parse",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_followup_schedule",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_followup_cancel",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_delivery_status",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_bounce_handle",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_unsubscribe",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "email_reply_route",
+      "tier": 2,
+      "family": "Email",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "call_prepare",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "call_place",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Permission required",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "call_receive",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "call_transfer",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "call_schedule",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "call_cancel",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "call_disposition",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "call_summary",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "voicemail_receive",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "callback_request",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "call_recording_consent",
+      "tier": 2,
+      "family": "Voice",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sms_draft",
+      "tier": 2,
+      "family": "Text messaging",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sms_send",
+      "tier": 2,
+      "family": "Text messaging",
+      "status": "Planned",
+      "role": "Permission required",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sms_receive",
+      "tier": 2,
+      "family": "Text messaging",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sms_reply",
+      "tier": 2,
+      "family": "Text messaging",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sms_status",
+      "tier": 2,
+      "family": "Text messaging",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sms_followup_schedule",
+      "tier": 2,
+      "family": "Text messaging",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sms_cancel",
+      "tier": 2,
+      "family": "Text messaging",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sms_opt_out",
+      "tier": 2,
+      "family": "Text messaging",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "sms_help",
+      "tier": 2,
+      "family": "Text messaging",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "contact_permission_check",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "suppression_check",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "suppression_update",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "channel_select",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "outreach_limit_check",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "conversation_create",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "thread_link",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "reply_classify",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "followup_cancel_all",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "human_handoff",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "owner_notify",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "reply_visibility_verify",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "escalation_resolve",
+      "tier": 2,
+      "family": "Conversation controls",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mandate_create",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mandate_limit_set",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mandate_revoke",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "request_clarification",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "quote_request",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "quote_receive",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "quote_normalize",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "quote_validate",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "offer_propose",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "counteroffer_draft",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "counteroffer_send",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "negotiate_price",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "negotiate_quantity",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "negotiate_delivery",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "negotiate_payment_terms",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "negotiate_warranty",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "negotiate_cancellation",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "concession_check",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "approval_request",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "approval_record",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "approval_revoke",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "negotiation_pause",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "negotiation_resume",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "negotiation_close",
+      "tier": 2,
+      "family": "Negotiation",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "appointment_slots",
+      "tier": 2,
+      "family": "Scheduling",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "appointment_hold",
+      "tier": 2,
+      "family": "Scheduling",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "appointment_book",
+      "tier": 2,
+      "family": "Scheduling",
+      "status": "Planned",
+      "role": "Permission required",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "appointment_reschedule",
+      "tier": 2,
+      "family": "Scheduling",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "appointment_cancel",
+      "tier": 2,
+      "family": "Scheduling",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "appointment_remind",
+      "tier": 2,
+      "family": "Scheduling",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "calendar_sync",
+      "tier": 2,
+      "family": "Scheduling",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "site_visit_schedule",
+      "tier": 2,
+      "family": "Scheduling",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_create",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_accept",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_submit",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_list",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_result",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_cancel",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_verify",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_retry",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_schedule",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "task_monitor",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mission_create",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mission_assign",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mission_ack",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mission_resume",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mission_expire",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "mission_close",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "aggregate",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "compose",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "fanout",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "subcontract",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Permission required",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "delegate_scope",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "delegate_revoke",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "route_advisor",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "browser_session",
+      "tier": 2,
+      "family": "Agent orchestration",
+      "status": "Planned",
+      "role": "Permission required",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "rfq-brief",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Request only",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "supplier-shortlist",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Request only",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "quote-comparison",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Request only",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "transaction_facilitation",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Offer candidate",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "quote_accept",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "quote_decline",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "booking_confirm",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "purchase_order_issue",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "purchase_order_ack",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "service_dispatch",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "delivery_track",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "fulfillment_submit",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "delivery_confirm",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "acceptance_record",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "reorder",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "service_cancel",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "dispute_open",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "dispute_resolve",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "provider_resale",
+      "tier": 3,
+      "family": "Commercial outcomes",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "payment_requirements",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "payment_authorize",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "payment_verify",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "payment_settle",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "payment_status",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "payment_reconcile",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "receipt_issue",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "receipt_retrieve",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "fulfillment_retry",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "delivery_retry",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "refund_request",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "refund_approve",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "refund_execute",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "refund_status",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "fee_reconcile",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "payout_reconcile",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    },
+    {
+      "id": "revenue_report",
+      "tier": 3,
+      "family": "Settlement and recovery",
+      "status": "Planned",
+      "role": "Bundled or internal",
+      "live": false,
+      "payable": false
+    }
+  ]
+}
