@@ -1,0 +1,64 @@
+name: Verify connector release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['manifest.json', '.github/workflows/verify-release.yml']
+permissions:
+  contents: read
+jobs:
+  bundle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: |
+          mkdir package
+          cp -r agentnet_mcp manifest.json LICENSE README.md icon.png pyproject.toml package/
+          cd package
+          npx --yes @anthropic-ai/mcpb@2.1.2 pack . ../agentnet.mcpb
+          cd ..
+          unzip -q agentnet.mcpb -d unpacked
+          python3 -B unpacked/agentnet_mcp/pilots/check.py
+          python3 -m pip wheel --no-deps . -w dist
+          sha256sum agentnet.mcpb dist/*.whl
+  parity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          path: connector
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: ValoremFoundation/agentnet
+          ref: a28b7d97a12f509ea4cc2ea6ee1fea706a3ffb36
+          persist-credentials: false
+          path: registry
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: ValoremFoundation/agentnet-site
+          ref: f3b15d8c522274f2d316b68d7704514e79205e13
+          persist-credentials: false
+          path: site
+      - name: Compare public data and exercise restricted connector
+        run: |
+          for file in catalog/operations.json catalog/document-review.json pilots/offers.json; do
+            cmp "registry/$file" "connector/agentnet_mcp/$file"
+          done
+          cd registry
+          python3 check_public.py ../site --release
+          python3 connectors/test_review.py
+          python3 connectors/check_package.py
+          node sdk/test.mjs
+      - name: Observe discovery without submitting data or initiating payment
+        working-directory: site
+        run: |
+          python3 discovery.py --live --first-cent
+      - name: Check preview routes with public GET requests
+        if: always()
+        working-directory: site
+        run: python3 first-cent/check_routes.py --public

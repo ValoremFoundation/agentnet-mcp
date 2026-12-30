@@ -1,0 +1,18 @@
+{
+  "manifest_version": "0.4",
+  "name": "agentnet-mcp",
+  "display_name": "AgentNet",
+  "version": "1.0.0",
+  "description": "Search business services, draft sourcing requests and review proposed invoice extraction terms locally. No uploads or payments.",
+  "author": {
+    "name": "Valorem Foundation, Inc. (AdValorem)",
+    "url": "https://github.com/ValoremFoundation"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://github.com/ValoremFoundation/agentnet-mcp",
+  "server": {
+    "type": "uv",
+    "entry_point": "agentnet_mcp/pilots/server.py"
+  }
+}
