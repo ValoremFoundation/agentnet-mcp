@@ -1,5 +1,5 @@
 {
-  "manifest_version": "0.4",
+  "manifest_version": "0.3",
   "name": "agentnet-mcp",
   "display_name": "AgentNet",
   "version": "1.0.0",
@@ -12,7 +12,33 @@
   "icon": "icon.png",
   "homepage": "https://github.com/ValoremFoundation/agentnet-mcp",
   "server": {
-    "type": "uv",
-    "entry_point": "agentnet_mcp/pilots/server.py"
+    "type": "python",
+    "entry_point": "agentnet_mcp/pilots/server.py",
+    "mcp_config": {
+      "command": "python3",
+      "args": [
+        "-B",
+        "-X",
+        "utf8",
+        "${__dirname}/agentnet_mcp/pilots/server.py"
+      ],
+      "platform_overrides": {
+        "win32": {
+          "command": "py",
+          "args": [
+            "-3",
+            "-B",
+            "-X",
+            "utf8",
+            "${__dirname}/agentnet_mcp/pilots/server.py"
+          ]
+        }
+      }
+    }
+  },
+  "compatibility": {
+    "runtimes": {
+      "python": ">=3.10"
+    }
   }
 }

@@ -24,6 +24,13 @@ jobs:
           python3 -B unpacked/agentnet_mcp/pilots/check.py
           python3 -m pip wheel --no-deps . -w dist
           sha256sum agentnet.mcpb dist/*.whl
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: agentnet-local-1.0.0
+          if-no-files-found: error
+          path: |
+            agentnet.mcpb
+            dist/*.whl
   parity:
     runs-on: ubuntu-24.04
     timeout-minutes: 6
