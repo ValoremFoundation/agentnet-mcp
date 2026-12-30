@@ -2,6 +2,8 @@
 
 Search business services, prepare a sourcing request and inspect invoice extraction terms in a local MCP client. AgentNet is building a marketplace where people and agents can request work and providers can offer services. This connector is a free, offline guide to the [AgentNet project](https://github.com/ValoremFoundation/agentnet).
 
+[Client setup](distribution/README.md) · [All eight tools](#try-it) · [AgentNet site documentation](https://github.com/ValoremFoundation/agentnet-site/tree/main/docs)
+
 ## Installation
 
 Use Python 3.10+ and Git. No API key or runtime dependencies. From a terminal:

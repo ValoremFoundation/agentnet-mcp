@@ -1,0 +1,10 @@
+extensions:
+  agentnet:
+    name: AgentNet
+    enabled: true
+    type: stdio
+    cmd: valorem-agentnet-mcp
+    args: []
+    description: Find business services, draft quote requests and review invoice extraction
+      terms locally. No uploads or payments.
+    envs: {}

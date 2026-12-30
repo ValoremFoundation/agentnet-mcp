@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "agentnet": {
+      "type": "stdio",
+      "command": "valorem-agentnet-mcp",
+      "args": []
+    }
+  }
+}
