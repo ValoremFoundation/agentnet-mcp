@@ -1,0 +1,46 @@
+name: Publish local connector to the MCP Registry
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-mcp.yml']
+permissions:
+  contents: read
+concurrency: agentnet-mcp-publish
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -B agentnet_mcp/pilots/check.py
+          node agentnet_mcp/sdk/test.mjs
+          docker build -t agentnet-local .
+          echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | docker run --rm -i --network none --read-only agentnet-local | jq -e '.result.tools | length == 8'
+  publish:
+    needs: check
+    if: github.repository == 'ValoremFoundation/agentnet-mcp' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          sparse-checkout: server.json
+          sparse-checkout-cone-mode: false
+      - name: Publish reviewed manual installation metadata only
+        shell: bash
+        run: |
+          set -euo pipefail
+          jq -e '.name == "io.github.ValoremFoundation/agentnet-mcp" and .version == "1.0.0" and .websiteUrl == "https://github.com/ValoremFoundation/agentnet-mcp#installation" and .remotes == null and .packages == null' server.json
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.63/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo "f941fe70294f400d98705b584c889d68172409eca22b392cc1e0a59eaf2ae043  publisher.tar.gz" | sha256sum --check -
+          tar xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish --skip-existing
