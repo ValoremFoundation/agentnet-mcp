@@ -1,0 +1,30 @@
+name: Check Docker Catalog candidate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['distribution/server.yaml', '.github/workflows/docker-catalog.yml']
+permissions:
+  contents: read
+jobs:
+  catalog:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          path: connector
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          repository: docker/mcp-registry
+          ref: 7acac061940d9b3d6bbfc7dd26b1e9c2ee17b15c
+          path: registry
+      - working-directory: registry
+        run: |
+          mkdir servers/agentnet-mcp
+          cp ../connector/distribution/server.yaml servers/agentnet-mcp/
+          go install github.com/go-task/task/v3/cmd/task@v3.45.4
+          "$(go env GOPATH)/bin/task" validate -- --name agentnet-mcp
+          "$(go env GOPATH)/bin/task" build -- --tools agentnet-mcp
