@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agentnet-mcp",
+  "version": "1.0.0",
+  "description": "Find business services, draft quote requests and review invoice extraction terms locally. No uploads or payments.",
+  "license": "MIT",
+  "author": {
+    "name": "Valorem Foundation, Inc. (AdValorem)"
+  },
+  "repository": "https://github.com/ValoremFoundation/agentnet-mcp",
+  "keywords": [
+    "procurement",
+    "invoice",
+    "mcp"
+  ]
+}

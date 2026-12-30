@@ -1,0 +1,16 @@
+{
+  "name": "agentnet-mcp",
+  "version": "1.0.0",
+  "description": "Find business services, draft quote requests and review invoice extraction terms locally. No uploads or payments.",
+  "mcpServers": {
+    "agentnet": {
+      "command": "python3",
+      "args": [
+        "-B",
+        "-X",
+        "utf8",
+        "${extensionPath}/agentnet_mcp/pilots/server.py"
+      ]
+    }
+  }
+}

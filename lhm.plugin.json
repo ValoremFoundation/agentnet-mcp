@@ -1,0 +1,226 @@
+{
+  "author": "Valorem Foundation, Inc. (AdValorem)",
+  "description": "Find business services, draft quote requests and review invoice extraction terms locally. No uploads or payments.",
+  "homepage": "https://github.com/ValoremFoundation/agentnet-mcp",
+  "identifier": "valoremfoundation-agentnet-mcp",
+  "name": "AgentNet",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "procurement",
+    "invoice",
+    "mcp"
+  ],
+  "tools": [
+    {
+      "name": "list_pilots",
+      "description": "List proposed USD service fees and terms. No checkout.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "prepare_request",
+      "description": "Draft a private buyer request locally. Never submits or pays. Use non-sensitive details.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "offer": {
+            "type": "string",
+            "enum": [
+              "rfq-brief",
+              "supplier-shortlist",
+              "quote-comparison"
+            ]
+          },
+          "need": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "deadline": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "offer",
+          "need",
+          "location",
+          "deadline"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "agentnet.checkout",
+      "description": "Review proposed document extraction checkout in one call. Demo only. Never sends documents or money.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "offer": {
+            "type": "string",
+            "enum": [
+              "document_extract"
+            ]
+          }
+        },
+        "required": [
+          "offer"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "agentnet.discover",
+      "description": "Search the roadmap by ID, family or status. Defaults to the three request pilots. Use * for all pages.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "agentnet.describe",
+      "description": "Read one roadmap entry and any request terms by exact offer ID.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "offer": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          }
+        },
+        "required": [
+          "offer"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "agentnet.price",
+      "description": "Read the proposed USD fee if available. No payment authorization.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "offer": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          }
+        },
+        "required": [
+          "offer"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "agentnet.provider.register",
+      "description": "Return the manual provider intake link and checklist. Does not create an account.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "agentnet.preview",
+      "description": "Draft a private buyer request locally. Never submits or pays. Use non-sensitive details.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "offer": {
+            "type": "string",
+            "enum": [
+              "rfq-brief",
+              "supplier-shortlist",
+              "quote-comparison"
+            ]
+          },
+          "need": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "deadline": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "offer",
+          "need",
+          "location",
+          "deadline"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "version": "1.0.0"
+}

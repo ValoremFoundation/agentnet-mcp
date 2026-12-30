@@ -1,0 +1,7 @@
+name: AgentNet
+version: 1.0.0
+schema: v1
+mcpServers:
+- name: agentnet
+  command: valorem-agentnet-mcp
+  args: []
